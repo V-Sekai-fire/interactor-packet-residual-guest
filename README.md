@@ -4,6 +4,10 @@ The 100-byte entity packet coded losslessly as a prediction plus a residual fix.
 
 Both ends compute the same predicted packet. The wire carries only what the prediction got wrong, in fixed slots, with zero where it was right. The decoder returns the current packet byte for byte, whatever the predictor. A better predictor only makes the packet smaller.
 
+## What it is for
+
+It makes the entity packet stream smaller without losing a bit of it.
+
 ## Status
 
 A spike. The guest ELF is the target and is not built yet. What is here is the verified codec, written in Python, and the plan.
@@ -32,7 +36,7 @@ The paired dataset is `chibifire/datasource-packet-residual` on Hugging Face: mo
 
 Snapshot: `e22b943a8e30c34d637b9bebfe165bf6f0ab3246`.
 
-## Reproduce
+## Build and run
 
 ```
 python3 ~/src/mixer-broadcaster/clients/python/tools/mm_to_packets.py MMG_DIR frames.bin --avatars 8 --ticks 400 --hz 20

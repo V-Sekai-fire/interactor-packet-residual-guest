@@ -5,3 +5,10 @@ path = ["LICENSE", ".gitignore", "README.md", "CITATION.cff", "docs/**", "REUSE.
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 K. S. Ernest (iFire) Lee"
 SPDX-License-Identifier = "MIT"
+
+# The files every guest repository shares.
+[[annotations]]
+path = [".gitignore", ".pre-commit-config.yaml", ".github/workflows/prek.yml", "CITATION.cff", "LICENSE*"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 K. S. Ernest (iFire) Lee"
+SPDX-License-Identifier = "MIT"
